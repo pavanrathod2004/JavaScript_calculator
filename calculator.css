@@ -1,0 +1,33 @@
+    body {
+        display: flex;
+        justify-content: center;
+        text-align: center;
+    }
+    
+    #calculator {
+        border: 1px solid rgb(95, 93, 93);
+        width: 300px;
+        border-radius: 10px;
+        background-color: black;
+    }
+    
+    #display {
+        margin: 10px;
+        width: 90%;
+        font-size: 35px;
+        border: 2px solid black;
+    }
+    
+    .Buttons-container {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+    
+    .Buttons {
+        height: 45px;
+        width: 50px;
+        margin: 7px;
+        border-radius: 50%;
+        background-color: rgb(210, 108, 30);
+    }
